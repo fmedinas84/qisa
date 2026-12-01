@@ -1,13 +1,26 @@
 import "./globals.css";
+import { content } from "./content";
+
+const { VERCEL_PROJECT_PRODUCTION_URL: productionHost, VERCEL_URL: deploymentHost } = process.env;
+const publicHost = productionHost || deploymentHost;
 
 export const metadata = {
-  title: "Qisa | Sitio en construcción",
+  ...(publicHost && {
+    metadataBase: new URL(`https://${publicHost}`),
+    alternates: { canonical: "/" },
+  }),
+  title: content.title,
+  description: content.description,
+  openGraph: {
+    type: "website",
+    locale: "es_CL",
+    siteName: content.name,
+    title: content.title,
+    description: content.description,
+    ...(publicHost && { url: "/", images: [{ url: "/qisa-hero.png", width: 1536, height: 1024, alt: content.hero.alt }] }),
+  },
 };
 
 export default function RootLayout({ children }) {
-  return (
-    <html lang="es">
-      <body>{children}</body>
-    </html>
-  );
+  return <html lang="es-CL"><body>{children}</body></html>;
 }

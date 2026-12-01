@@ -1,8 +1,86 @@
+import Image from "next/image";
+import { content } from "./content";
+import { Action, Brand, Feature } from "./ui";
+
 export default function Home() {
+  const { hero, stats, benefits, process, trust, closing } = content;
   return (
-    <main>
-      <p>Qisa</p>
-      <h1>Sitio en construcción</h1>
-    </main>
+    <>
+      <a className="skip-link" href="#contenido">Ir al contenido</a>
+      <header className="site-header" id="inicio">
+        <div className="wrap header-inner">
+          <Brand href="#inicio" />
+          <nav aria-label="Navegación principal">
+            {content.navigation.map(({ id, label }) => <a key={id} href={`#${id}`}>{label}</a>)}
+          </nav>
+          <Action placement="header" />
+        </div>
+      </header>
+      <main id="contenido">
+        <section className="hero wrap" aria-labelledby="hero-title">
+          <div className="hero-copy">
+            <p className="eyebrow">{hero.label}</p>
+            <h1 id="hero-title"><span>{hero.heading}</span> <em>{hero.emphasis}</em></h1>
+            <p className="lede">{hero.description}</p>
+            <div className="actions">
+              <Action placement="hero" />
+              <Action placement="hero" action="learn" secondary />
+            </div>
+          </div>
+          <div className="hero-image">
+            <Image src="/qisa-hero.png" alt={hero.alt} fill preload sizes="(max-width: 760px) 92vw, (max-width: 1280px) 47vw, 588px" />
+          </div>
+        </section>
+        <section className="stats" aria-labelledby="stats-title">
+          <div className="wrap stats-inner">
+            <h2 id="stats-title">Maternidad y trabajo en Chile</h2>
+            <ul>
+              {stats.map(({ value, text, source, url }) => (
+                <li key={source}><strong>{value}</strong><p>{text}</p><a href={url}>{source}</a></li>
+              ))}
+            </ul>
+          </div>
+        </section>
+        <section className="wrap section" id="beneficios" aria-labelledby="benefits-title">
+          <h2 id="benefits-title">{benefits.heading}</h2>
+          <ul className="features">
+            {benefits.items.map(item => <li key={item.title}><Feature item={item} /></li>)}
+          </ul>
+          <Action placement="benefits" />
+        </section>
+        <section className="process" id="como-funciona" aria-labelledby="process-title">
+          <div className="wrap section">
+            <p className="eyebrow">{content.navigation[1].label}</p>
+            <h2 id="process-title">{process.heading}</h2>
+            <ol className="features steps">
+              {process.items.map((item, index) => (
+                <li key={item.title}><span className="step-number" aria-hidden="true">0{index + 1}</span><Feature item={item} /></li>
+              ))}
+            </ol>
+          </div>
+        </section>
+        <section className="wrap section trust" id="nosotros" aria-labelledby="trust-title">
+          <div><p className="eyebrow">{content.navigation[2].label}</p><h2 id="trust-title">{trust.heading}</h2><p className="lede">{trust.description}</p></div>
+          <ul className="trust-items">
+            {trust.items.map(item => <li key={item.title}><Feature item={item} /></li>)}
+          </ul>
+        </section>
+        <section className="closing" aria-labelledby="closing-title">
+          <div className="wrap section">
+            <h2 id="closing-title">{closing.heading}</h2>
+            <p className="lede">{closing.description}</p>
+            <div className="actions">
+              <Action placement="closing" />
+              <Action placement="closing" action="information" secondary />
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer className="wrap footer-inner">
+        <Brand href="#inicio" />
+        <small>© {new Date().getUTCFullYear()} {content.name}. {content.copyright}</small>
+        <a href="/privacidad">{content.privacy.heading}</a>
+      </footer>
+    </>
   );
 }
