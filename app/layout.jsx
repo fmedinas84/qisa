@@ -9,6 +9,7 @@ export const metadata = {
     metadataBase: new URL(`https://${publicHost}`),
     alternates: { canonical: "/" },
   }),
+  robots: { index: false },
   title: content.title,
   description: content.description,
   openGraph: {
