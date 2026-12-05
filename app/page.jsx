@@ -1,4 +1,5 @@
 import Image from "next/image";
+import TeamProfiles from "./team-profiles";
 import { content } from "./content";
 import { Action, Brand, Feature } from "./ui";
 
@@ -28,15 +29,15 @@ export default function Home() {
             </div>
           </div>
           <div className="hero-image">
-            <Image src="/qisa-hero.png" alt={hero.alt} fill preload sizes="(max-width: 760px) 92vw, (max-width: 1280px) 47vw, 588px" />
+            <Image src="/qisa-maternidad.png" alt={hero.alt} fill preload sizes="(max-width: 760px) 92vw, (max-width: 1280px) 47vw, 588px" />
           </div>
         </section>
         <section className="stats" aria-labelledby="stats-title">
           <div className="wrap stats-inner">
-            <h2 id="stats-title">Maternidad y trabajo en Chile</h2>
+            <h2 id="stats-title">{stats.heading}</h2>
             <ul>
-              {stats.map(({ value, text, source, url }) => (
-                <li key={source}><strong>{value}</strong><p>{text}</p><a href={url}>{source}</a></li>
+              {stats.items.map(({ value, text }) => (
+                <li key={value}><strong>{value}</strong><p>{text}</p></li>
               ))}
             </ul>
           </div>
@@ -64,6 +65,7 @@ export default function Home() {
           <ul className="trust-items">
             {trust.items.map(item => <li key={item.title}><Feature item={item} /></li>)}
           </ul>
+          <TeamProfiles team={trust.team} />
         </section>
         <section className="closing" aria-labelledby="closing-title">
           <div className="wrap section">

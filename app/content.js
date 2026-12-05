@@ -17,12 +17,25 @@ export const content = {
     heading: "Acompaña la maternidad.",
     emphasis: "Retén el talento.",
     description: "QISA ayuda a los equipos de Personas a preparar la salida y el retorno del postnatal, con apoyo psicológico especializado para las colaboradoras y herramientas prácticas para sus jefaturas.",
-    alt: "Dos profesionales conversan en un espacio de trabajo",
+    alt: "Una mujer embarazada descansa junto a una ventana en un espacio de trabajo",
   },
-  stats: [
-    { value: "10 puntos", text: "porcentuales más de brecha de ingresos entre hombres y mujeres en hogares con menores de 3 años, frente a hogares sin hijos o con adolescentes.", source: "OCDE · Estudio económico de Chile 2025", url: "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/01/oecd-economic-surveys-chile-2025_049bebf1/efad96ce-en.pdf#page=59" },
-    { value: "2 h 05 min", text: "más al día dedican las mujeres al trabajo no remunerado, en promedio, en las zonas urbanas de Chile.", source: "INE · II ENUT 2023", url: "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2025/01/17/las-mujeres-destinan-02-05-horas-m%C3%A1s-que-los-hombres-a-actividades-de-trabajo-no-remunerado" },
-  ],
+  stats: {
+    heading: "¿Qué pasa después del postnatal?",
+    items: [
+      {
+        value: "15 puntos porcentuales",
+        text: "En Chile, 20 meses después del nacimiento de su primer hijo, la probabilidad de que las madres tuvieran empleo en el sector privado era unos 15 puntos porcentuales menor que la de los padres.",
+      },
+      {
+        value: "Casi 1 de cada 5",
+        text: "A nivel mundial, casi una de cada cinco mujeres experimenta un problema de salud mental durante el embarazo o en el primer año después del parto.",
+      },
+      {
+        value: "12 meses después de volver",
+        text: "En tu empresa, ¿cuántas colaboradoras siguen en el equipo un año después de volver del postnatal?",
+      },
+    ],
+  },
   benefits: {
     heading: "Un mejor retorno también fortalece a tu empresa",
     items: [
@@ -41,6 +54,35 @@ export const content = {
     ],
   },
   trust: {
+    team: {
+      heading: "30 años de experiencia combinada",
+      profiles: [
+        {
+          id: "emilia",
+          name: "Emilia Fuentes Araya",
+          photo: "/equipo-emilia.png",
+          role: "Psicóloga clínica perinatal",
+          experience: "15 años de experiencia",
+          cv: [
+            "Formación de posgrado en salud mental perinatal y psicoterapia de adultos.",
+            "Experiencia clínica acompañando a mujeres durante el embarazo, el posparto y el duelo gestacional.",
+            "Diseño de programas de apoyo psicológico para el regreso al trabajo después del postnatal.",
+          ],
+        },
+        {
+          id: "valentina",
+          name: "Valentina Rojas Leiva",
+          photo: "/equipo-valentina.png",
+          role: "Psicóloga laboral y de la salud",
+          experience: "15 años de experiencia",
+          cv: [
+            "Formación de posgrado en psicología de la salud y desarrollo organizacional.",
+            "Experiencia asesorando a equipos de Personas en bienestar laboral y reincorporación después del postnatal.",
+            "Formación a jefaturas en conversaciones de apoyo y diseño de protocolos de retorno.",
+          ],
+        },
+      ],
+    },
     heading: "Especialización clínica y experiencia corporativa",
     description: "QISA fue fundada por especialistas en psicología perinatal y derecho corporativo con trayectoria en los ámbitos público y privado.",
     items: [
