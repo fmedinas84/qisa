@@ -1,3 +1,5 @@
+import Image from "next/image";
+import logo from "../public/qisa-logo.png";
 import { content } from "./content";
 
 const paths = {
@@ -15,7 +17,7 @@ export function Icon({ name }) {
 }
 
 export function Brand({ href }) {
-  return <a className="brand" href={href}>{content.name}<span aria-hidden="true" /></a>;
+  return <a className="brand" href={href} aria-label="Qisa, inicio"><Image src={logo} alt="" unoptimized /></a>;
 }
 
 export function Action({ action = "meeting", placement, secondary = false, href }) {

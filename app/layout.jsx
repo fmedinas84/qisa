@@ -17,7 +17,7 @@ export const metadata = {
     siteName: content.name,
     title: content.title,
     description: content.description,
-    ...(publicHost && { url: "/", images: [{ url: "/qisa-hero.png", width: 1536, height: 1024, alt: content.hero.alt }] }),
+    ...(publicHost && { url: "/", images: [{ url: "/qisa-maternidad.png", width: 1536, height: 1024, alt: content.hero.alt }] }),
   },
 };
 

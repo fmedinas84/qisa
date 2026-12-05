@@ -17,7 +17,7 @@ export const content = {
     heading: "Acompaña la maternidad.",
     emphasis: "Retén el talento.",
     description: "QISA ayuda a los equipos de Personas a preparar la salida y el retorno del postnatal, con apoyo psicológico especializado para las colaboradoras y herramientas prácticas para sus jefaturas.",
-    alt: "Dos profesionales conversan en un espacio de trabajo",
+    alt: "Una mujer embarazada descansa junto a una ventana en un espacio de trabajo",
   },
   stats: [
     { value: "10 puntos", text: "porcentuales más de brecha de ingresos entre hombres y mujeres en hogares con menores de 3 años, frente a hogares sin hijos o con adolescentes.", source: "OCDE · Estudio económico de Chile 2025", url: "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/01/oecd-economic-surveys-chile-2025_049bebf1/efad96ce-en.pdf#page=59" },

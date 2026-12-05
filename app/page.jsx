@@ -28,7 +28,7 @@ export default function Home() {
             </div>
           </div>
           <div className="hero-image">
-            <Image src="/qisa-hero.png" alt={hero.alt} fill preload sizes="(max-width: 760px) 92vw, (max-width: 1280px) 47vw, 588px" />
+            <Image src="/qisa-maternidad.png" alt={hero.alt} fill preload sizes="(max-width: 760px) 92vw, (max-width: 1280px) 47vw, 588px" />
           </div>
         </section>
         <section className="stats" aria-labelledby="stats-title">
