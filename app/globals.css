@@ -70,13 +70,14 @@ nav a { text-decoration: none; }
 .stats { background: var(--sage); }
 .process { background: var(--sand); }
 .process .features li { border-color: var(--primary); }
-.stats-inner { display: grid; grid-template-columns: 1fr 3fr; align-items: start; gap: 1.5rem; padding-block: 2.2rem; }
-.stats h2 { font: 600 1rem/1.4 var(--font); letter-spacing: normal; max-width: 15ch; }
+.stats-inner { display: grid; gap: 1.5rem; padding-block: 2.2rem; }
+.stats h2 { font: 600 clamp(1.25rem, 2.4vw, 1.8rem)/1.2 var(--font); letter-spacing: normal; }
 .stats ul, .features, .trust-items { list-style: none; padding: 0; }
-.stats ul { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+.stats ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
 .stats li { border-inline-start: 1px solid var(--primary); padding-inline-start: 1.4rem; }
-.stats strong { font: 600 clamp(1.8rem, 3vw, 2.55rem)/1 var(--font); }
+.stats strong { font: 600 clamp(1.4rem, 2.55vw, 2.1rem)/1.12 var(--font); }
 .stats p { max-width: 42ch; margin-block: .45rem; font-size: .87rem; color: var(--ink); }
+.stats .stats-takeaway { max-width: 72ch; margin: 0; font-size: 1rem; }
 .stats a:hover { color: var(--ink); }
 .stats a { font-size: .75rem; font-weight: 600; }
 
@@ -127,15 +128,15 @@ nav a { text-decoration: none; }
 @media (max-width: 760px) {
   .header-inner { min-height: auto; flex-wrap: wrap; gap: .9rem; padding-block: .8rem; }
   nav { order: 1; width: 100%; }
-  .hero, .stats-inner, .trust { grid-template-columns: 1fr; }
+  .hero, .trust { grid-template-columns: 1fr; }
   .hero-image { min-height: 0; aspect-ratio: 1.35; border-bottom-right-radius: 48px; }
   .hero h1 { font-size: clamp(2.8rem, 9vw, 4.6rem); }
-  .stats h2 { max-width: none; }
+  .stats ul { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 480px) {
   .section { padding-block: 3.3rem; }
-  .stats ul, .features:not(.steps), .steps { grid-template-columns: 1fr; }
+  .features:not(.steps), .steps { grid-template-columns: 1fr; }
   .steps li { padding-right: 2.4rem; }
   .action { padding-inline: .7rem; }
   .footer-inner small { order: 1; width: 100%; }

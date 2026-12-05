@@ -19,10 +19,30 @@ export const content = {
     description: "QISA ayuda a los equipos de Personas a preparar la salida y el retorno del postnatal, con apoyo psicológico especializado para las colaboradoras y herramientas prácticas para sus jefaturas.",
     alt: "Una mujer embarazada descansa junto a una ventana en un espacio de trabajo",
   },
-  stats: [
-    { value: "10 puntos", text: "porcentuales más de brecha de ingresos entre hombres y mujeres en hogares con menores de 3 años, frente a hogares sin hijos o con adolescentes.", source: "OCDE · Estudio económico de Chile 2025", url: "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/01/oecd-economic-surveys-chile-2025_049bebf1/efad96ce-en.pdf#page=59" },
-    { value: "2 h 05 min", text: "más al día dedican las mujeres al trabajo no remunerado, en promedio, en las zonas urbanas de Chile.", source: "INE · II ENUT 2023", url: "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2025/01/17/las-mujeres-destinan-02-05-horas-m%C3%A1s-que-los-hombres-a-actividades-de-trabajo-no-remunerado" },
-  ],
+  stats: {
+    heading: "¿Qué pasa después del postnatal?",
+    items: [
+      {
+        value: "15 puntos porcentuales",
+        text: "En Chile, 20 meses después del nacimiento de su primer hijo, la probabilidad de que las madres tuvieran empleo en el sector privado era unos 15 puntos porcentuales menor que la de los padres.",
+        source: "Contreras, Muñoz y Otero · Chile, 2024",
+        url: "https://bidat.gob.cl/mant-solicitudes-colaboracion/solicitudes/download/4/ID62_informe_final_v1.pdf#page=3",
+      },
+      {
+        value: "Casi 1 de cada 5",
+        text: "A nivel mundial, casi una de cada cinco mujeres experimenta un problema de salud mental durante el embarazo o en el primer año después del parto.",
+        source: "OMS · Salud mental perinatal, 2022",
+        url: "https://www.who.int/news/item/19-09-2022-launch-of-the-who-guide-for-integration-of-perinatal-mental-health",
+      },
+      {
+        value: "12 meses después de volver",
+        text: "En tu empresa, ¿cuántas colaboradoras siguen en el equipo un año después de volver del postnatal?",
+        source: "GRI 401-3 · Retención tras el permiso parental",
+        url: "https://www.globalreporting.org/publications/documents/english/gri-401-employment-2016/",
+      },
+    ],
+    takeaway: "Qisa ayuda a RR. HH. a preparar el regreso junto a las jefaturas, ofrecer apoyo psicológico especializado y hacer seguimiento a la continuidad laboral.",
+  },
   benefits: {
     heading: "Un mejor retorno también fortalece a tu empresa",
     items: [

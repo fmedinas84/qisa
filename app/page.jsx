@@ -33,12 +33,13 @@ export default function Home() {
         </section>
         <section className="stats" aria-labelledby="stats-title">
           <div className="wrap stats-inner">
-            <h2 id="stats-title">Maternidad y trabajo en Chile</h2>
+            <h2 id="stats-title">{stats.heading}</h2>
             <ul>
-              {stats.map(({ value, text, source, url }) => (
+              {stats.items.map(({ value, text, source, url }) => (
                 <li key={source}><strong>{value}</strong><p>{text}</p><a href={url}>{source}</a></li>
               ))}
             </ul>
+            <p className="stats-takeaway">{stats.takeaway}</p>
           </div>
         </section>
         <section className="wrap section" id="beneficios" aria-labelledby="benefits-title">
