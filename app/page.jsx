@@ -1,4 +1,5 @@
 import Image from "next/image";
+import TeamProfiles from "./team-profiles";
 import { content } from "./content";
 import { Action, Brand, Feature } from "./ui";
 
@@ -35,11 +36,10 @@ export default function Home() {
           <div className="wrap stats-inner">
             <h2 id="stats-title">{stats.heading}</h2>
             <ul>
-              {stats.items.map(({ value, text, source, url }) => (
-                <li key={source}><strong>{value}</strong><p>{text}</p><a href={url}>{source}</a></li>
+              {stats.items.map(({ value, text }) => (
+                <li key={value}><strong>{value}</strong><p>{text}</p></li>
               ))}
             </ul>
-            <p className="stats-takeaway">{stats.takeaway}</p>
           </div>
         </section>
         <section className="wrap section" id="beneficios" aria-labelledby="benefits-title">
@@ -65,6 +65,7 @@ export default function Home() {
           <ul className="trust-items">
             {trust.items.map(item => <li key={item.title}><Feature item={item} /></li>)}
           </ul>
+          <TeamProfiles team={trust.team} />
         </section>
         <section className="closing" aria-labelledby="closing-title">
           <div className="wrap section">

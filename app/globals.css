@@ -77,9 +77,6 @@ nav a { text-decoration: none; }
 .stats li { border-inline-start: 1px solid var(--primary); padding-inline-start: 1.4rem; }
 .stats strong { font: 600 clamp(1.4rem, 2.55vw, 2.1rem)/1.12 var(--font); }
 .stats p { max-width: 42ch; margin-block: .45rem; font-size: .87rem; color: var(--ink); }
-.stats .stats-takeaway { max-width: 72ch; margin: 0; font-size: 1rem; }
-.stats a:hover { color: var(--ink); }
-.stats a { font-size: .75rem; font-weight: 600; }
 
 .features { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; margin-block: 2.6rem 2rem; }
 .features li { border-top: 1px solid var(--line); padding-top: 1.2rem; }
@@ -149,3 +146,18 @@ nav a { text-decoration: none; }
 @media (prefers-reduced-motion: no-preference) {
   nav a, .footer-inner a { transition: color 160ms ease; }
 }
+
+.team { grid-column: 1 / -1; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.team > h3 { margin-top: .5rem; font-size: clamp(1.35rem, 2.5vw, 1.8rem); }
+.team-list { list-style: none; padding: 0; margin-top: 1rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: 1rem; }
+.team-profile { display: flex; align-items: center; gap: 1rem; width: 100%; text-align: left; padding: 1rem; border-radius: .6rem; color: var(--ink); border: 1px solid var(--line); background: var(--sand); cursor: pointer; }
+.team-profile img { border-radius: 50%; object-fit: cover; flex: none; }
+.team-profile strong, .team-profile span { display: block; }
+.team-profile-link { text-decoration: underline; text-underline-offset: .22em; margin-top: .3rem; }
+.team-profile:focus-visible, .team-close:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.team-dialog { width: min(34rem, calc(100% - 2rem)); padding: clamp(1.25rem, 4vw, 2rem); border: 1px solid var(--line); border-radius: .75rem; color: var(--ink); background: var(--paper); max-height: 85dvh; overflow: auto; }
+.team-dialog::backdrop { background: rgb(28 69 69 / .65); }
+.team-dialog form { display: flex; justify-content: flex-end; margin-bottom: 1rem; }
+.team-close { border: 1px solid var(--primary); border-radius: 999px; color: var(--ink); background: transparent; padding: .45rem .9rem; cursor: pointer; }
+.team-dialog h3, .team-dialog ul { margin-top: .65rem; }
+.team-dialog li + li { margin-top: .4rem; }

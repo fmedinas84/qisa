@@ -25,23 +25,16 @@ export const content = {
       {
         value: "15 puntos porcentuales",
         text: "En Chile, 20 meses después del nacimiento de su primer hijo, la probabilidad de que las madres tuvieran empleo en el sector privado era unos 15 puntos porcentuales menor que la de los padres.",
-        source: "Contreras, Muñoz y Otero · Chile, 2024",
-        url: "https://bidat.gob.cl/mant-solicitudes-colaboracion/solicitudes/download/4/ID62_informe_final_v1.pdf#page=3",
       },
       {
         value: "Casi 1 de cada 5",
         text: "A nivel mundial, casi una de cada cinco mujeres experimenta un problema de salud mental durante el embarazo o en el primer año después del parto.",
-        source: "OMS · Salud mental perinatal, 2022",
-        url: "https://www.who.int/news/item/19-09-2022-launch-of-the-who-guide-for-integration-of-perinatal-mental-health",
       },
       {
         value: "12 meses después de volver",
         text: "En tu empresa, ¿cuántas colaboradoras siguen en el equipo un año después de volver del postnatal?",
-        source: "GRI 401-3 · Retención tras el permiso parental",
-        url: "https://www.globalreporting.org/publications/documents/english/gri-401-employment-2016/",
       },
     ],
-    takeaway: "Qisa ayuda a RR. HH. a preparar el regreso junto a las jefaturas, ofrecer apoyo psicológico especializado y hacer seguimiento a la continuidad laboral.",
   },
   benefits: {
     heading: "Un mejor retorno también fortalece a tu empresa",
@@ -61,6 +54,35 @@ export const content = {
     ],
   },
   trust: {
+    team: {
+      heading: "30 años de experiencia combinada",
+      profiles: [
+        {
+          id: "emilia",
+          name: "Emilia Fuentes Araya",
+          photo: "/equipo-emilia.png",
+          role: "Psicóloga clínica perinatal",
+          experience: "15 años de experiencia",
+          cv: [
+            "Formación de posgrado en salud mental perinatal y psicoterapia de adultos.",
+            "Experiencia clínica acompañando a mujeres durante el embarazo, el posparto y el duelo gestacional.",
+            "Diseño de programas de apoyo psicológico para el regreso al trabajo después del postnatal.",
+          ],
+        },
+        {
+          id: "valentina",
+          name: "Valentina Rojas Leiva",
+          photo: "/equipo-valentina.png",
+          role: "Psicóloga laboral y de la salud",
+          experience: "15 años de experiencia",
+          cv: [
+            "Formación de posgrado en psicología de la salud y desarrollo organizacional.",
+            "Experiencia asesorando a equipos de Personas en bienestar laboral y reincorporación después del postnatal.",
+            "Formación a jefaturas en conversaciones de apoyo y diseño de protocolos de retorno.",
+          ],
+        },
+      ],
+    },
     heading: "Especialización clínica y experiencia corporativa",
     description: "QISA fue fundada por especialistas en psicología perinatal y derecho corporativo con trayectoria en los ámbitos público y privado.",
     items: [
