@@ -6,7 +6,6 @@ export const content = {
     { id: "beneficios", label: "Beneficios" },
     { id: "como-funciona", label: "Cómo funciona" },
     { id: "para-tu-empresa", label: "Qisa para tu empresa" },
-    { id: "nosotros", label: "Nosotros" },
   ],
   actions: {
     learn: "Conoce QISA",
@@ -42,12 +41,10 @@ export const content = {
       { icon: "path", title: "Sostén las trayectorias", text: "Prepara la salida y el retorno del postnatal para favorecer la continuidad profesional de tus colaboradoras." },
       { icon: "people", title: "Prepara a tus jefaturas", text: "Entrega pautas claras para gestionar reincorporaciones y acompañar situaciones sensibles, como un duelo gestacional." },
       { icon: "heart", title: "Facilita el acceso al apoyo", text: "Acerca atención psicológica perinatal especializada y confidencial a quienes la necesitan." },
-      { icon: "chart", title: "Decide con mejores datos", text: "Usa indicadores agregados de retorno y retención para orientar tus iniciativas de conciliación." },
     ],
   },
   process: {
     label: "Cómo funciona",
-    imageAlt: "Una profesional embarazada revisa un documento con una colega en la oficina",
     heading: "Así se prepara un retorno del postnatal",
     example: "Una colaboradora vuelve el próximo mes. Así se coordinan Personas, su jefatura y Qisa para acompañar la reincorporación.",
     items: [
@@ -58,10 +55,7 @@ export const content = {
   },
   company: {
     heading: "Qisa para tu empresa",
-    description: "Qisa es para empresas de cualquier tamaño, desde equipos pequeños hasta grandes organizaciones. Adaptamos el alcance del programa, la formación de jefaturas y el seguimiento a las necesidades, el tamaño y la forma de trabajar de tu equipo.",
-  },
-  trust: {
-    label: "Nosotros",
+    description: "Qisa es para empresas de cualquier tamaño, desde equipos pequeños hasta grandes organizaciones. Adaptamos el alcance del programa, y la formación de jefaturas a las necesidades, el tamaño y la forma de trabajar de tu equipo.",
     team: {
       heading: "30 años de experiencia combinada",
       profiles: [
@@ -91,9 +85,7 @@ export const content = {
         },
       ],
     },
-    heading: "Seguimiento y confianza",
-    followup: "Personas recibe una devolución ejecutiva con indicadores agregados de retorno y retención para revisar cómo está funcionando el programa.",
-    description: "QISA fue fundada por especialistas en psicología perinatal y derecho corporativo con trayectoria en los ámbitos público y privado.",
+    teamDescription: "QISA fue fundada por especialistas en psicología perinatal y derecho corporativo con trayectoria en los ámbitos público y privado.",
     items: [
       { icon: "heart", title: "Atención perinatal especializada", text: "Psicoterapia breve focalizada y acompañamiento en los hitos de salida y retorno laboral." },
       { icon: "lock", title: "Confidencialidad clínica", text: "Las sesiones se mantienen bajo secreto profesional. La empresa recibe únicamente información agregada." },
