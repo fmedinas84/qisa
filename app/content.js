@@ -87,8 +87,21 @@ export const content = {
     },
     teamDescription: "QISA fue fundada por especialistas en psicología perinatal y derecho corporativo con trayectoria en los ámbitos público y privado.",
     items: [
-      { icon: "heart", title: "Atención perinatal especializada", text: "Psicoterapia breve focalizada y acompañamiento en los hitos de salida y retorno laboral." },
-      { icon: "lock", title: "Confidencialidad clínica", text: "El contenido de las sesiones se mantiene bajo secreto profesional." },
+      {
+        icon: "path",
+        title: "Coaching perinatal de transición",
+        text: "Dos sesiones online por etapa para preparar la salida prenatal o el regreso del postnatal. El acompañamiento para el regreso puede comenzar dos semanas antes de volver.",
+      },
+      {
+        icon: "heart",
+        title: "Psicoterapia breve perinatal",
+        text: "Atención psicológica especializada según la necesidad clínica de cada colaboradora. El contenido de las sesiones se mantiene bajo secreto profesional.",
+      },
+      {
+        icon: "people",
+        title: "Formación para jefaturas y Personas",
+        text: "Herramientas para preparar conversaciones de reincorporación, acordar apoyos y orientar protocolos internos de conciliación.",
+      },
     ],
   },
   closing: {
