@@ -5,12 +5,11 @@ export const content = {
   navigation: [
     { id: "beneficios", label: "Beneficios" },
     { id: "como-funciona", label: "Cómo funciona" },
-    { id: "nosotros", label: "Nosotros" },
+    { id: "para-tu-empresa", label: "Qisa para tu empresa" },
   ],
   actions: {
-    meeting: "Agendar una reunión",
     learn: "Conoce QISA",
-    information: "Solicitar más información",
+    information: "Solicito más información",
   },
   hero: {
     label: "Salud mental materna en el trabajo",
@@ -42,18 +41,21 @@ export const content = {
       { icon: "path", title: "Sostén las trayectorias", text: "Prepara la salida y el retorno del postnatal para favorecer la continuidad profesional de tus colaboradoras." },
       { icon: "people", title: "Prepara a tus jefaturas", text: "Entrega pautas claras para gestionar reincorporaciones y acompañar situaciones sensibles, como un duelo gestacional." },
       { icon: "heart", title: "Facilita el acceso al apoyo", text: "Acerca atención psicológica perinatal especializada y confidencial a quienes la necesitan." },
-      { icon: "chart", title: "Decide con mejores datos", text: "Usa indicadores agregados de retorno y retención para orientar tus iniciativas de conciliación." },
     ],
   },
   process: {
-    heading: "Del diagnóstico al seguimiento",
+    label: "Cómo funciona",
+    heading: "Así se prepara un retorno del postnatal",
+    example: "Una colaboradora vuelve el próximo mes. Así se coordinan Personas, su jefatura y Qisa para acompañar la reincorporación.",
     items: [
-      { icon: "search", title: "Entendemos tu organización", text: "Identificamos con RR. HH. cómo se gestionan hoy las transiciones y acordamos prioridades." },
-      { icon: "heart", title: "Ponemos en marcha el programa", text: "Sensibilizamos a los equipos, formamos a las jefaturas y ofrecemos acompañamiento individual especializado." },
-      { icon: "chart", title: "Revisamos los indicadores", text: "Compartimos una devolución ejecutiva con métricas agregadas y oportunidades de mejora." },
+      { icon: "search", title: "Personas coordina el regreso", text: "Revisamos juntos cómo se prepara hoy la reincorporación y acordamos prioridades para el programa." },
+      { icon: "heart", title: "La jefatura prepara la reincorporación", text: "Qisa entrega pautas para conversar sobre el regreso y acordar cómo acompañar a la colaboradora." },
+      { icon: "chart", title: "Qisa acompaña a la colaboradora", text: "Ofrecemos apoyo psicológico perinatal individual y confidencial durante la transición." },
     ],
   },
-  trust: {
+  company: {
+    heading: "Qisa para tu empresa",
+    description: "Qisa es para empresas de cualquier tamaño, desde equipos pequeños hasta grandes organizaciones. Adaptamos el alcance del programa y la formación de jefaturas a las necesidades, el tamaño y la forma de trabajar de tu equipo.",
     team: {
       heading: "30 años de experiencia combinada",
       profiles: [
@@ -83,16 +85,15 @@ export const content = {
         },
       ],
     },
-    heading: "Especialización clínica y experiencia corporativa",
-    description: "QISA fue fundada por especialistas en psicología perinatal y derecho corporativo con trayectoria en los ámbitos público y privado.",
+    teamDescription: "QISA fue fundada por especialistas en psicología perinatal y derecho corporativo con trayectoria en los ámbitos público y privado.",
     items: [
       { icon: "heart", title: "Atención perinatal especializada", text: "Psicoterapia breve focalizada y acompañamiento en los hitos de salida y retorno laboral." },
-      { icon: "lock", title: "Confidencialidad clínica", text: "Las sesiones se mantienen bajo secreto profesional. La empresa recibe únicamente información agregada." },
+      { icon: "lock", title: "Confidencialidad clínica", text: "El contenido de las sesiones se mantiene bajo secreto profesional." },
     ],
   },
   closing: {
     heading: "Conversemos sobre cómo QISA puede aportar valor a tu organización",
-    description: "Conoce nuestra propuesta y descubre cómo podemos responder a las necesidades de tu empresa.",
+    description: "En una primera reunión revisamos cómo gestiona hoy tu equipo el regreso del postnatal y qué apoyo tendría sentido implementar en tu organización.",
   },
   privacy: {
     heading: "Política de privacidad",

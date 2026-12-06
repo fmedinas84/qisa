@@ -1,10 +1,11 @@
 import Image from "next/image";
+import FloatingAction from "./floating-action";
 import TeamProfiles from "./team-profiles";
 import { content } from "./content";
 import { Action, Brand, Feature } from "./ui";
 
 export default function Home() {
-  const { hero, stats, benefits, process, trust, closing } = content;
+  const { hero, stats, benefits, process, company, closing } = content;
   return (
     <>
       <a className="skip-link" href="#contenido">Ir al contenido</a>
@@ -50,9 +51,13 @@ export default function Home() {
           <Action placement="benefits" />
         </section>
         <section className="process" id="como-funciona" aria-labelledby="process-title">
+          <div className="process-image" aria-hidden="true">
+            <Image src="/qisa-retorno-laboral.png" alt="" fill sizes="100vw" />
+          </div>
           <div className="wrap section">
-            <p className="eyebrow">{content.navigation[1].label}</p>
+            <p className="eyebrow">{process.label}</p>
             <h2 id="process-title">{process.heading}</h2>
+            <p className="lede process-example">{process.example}</p>
             <ol className="features steps">
               {process.items.map((item, index) => (
                 <li key={item.title}><span className="step-number" aria-hidden="true">0{index + 1}</span><Feature item={item} /></li>
@@ -60,12 +65,18 @@ export default function Home() {
             </ol>
           </div>
         </section>
-        <section className="wrap section trust" id="nosotros" aria-labelledby="trust-title">
-          <div><p className="eyebrow">{content.navigation[2].label}</p><h2 id="trust-title">{trust.heading}</h2><p className="lede">{trust.description}</p></div>
+        <section className="wrap section trust" id="para-tu-empresa" aria-labelledby="company-title">
+          <div>
+            <h2 id="company-title">{company.heading}</h2>
+            <p className="lede">{company.description}</p>
+          </div>
           <ul className="trust-items">
-            {trust.items.map(item => <li key={item.title}><Feature item={item} /></li>)}
+            {company.items.map(item => <li key={item.title}><Feature item={item} /></li>)}
           </ul>
-          <TeamProfiles team={trust.team} />
+          <div className="trust-team" id="nosotros">
+            <p>{company.teamDescription}</p>
+            <TeamProfiles team={company.team} />
+          </div>
         </section>
         <section className="closing" aria-labelledby="closing-title">
           <div className="wrap section">
@@ -73,16 +84,16 @@ export default function Home() {
             <p className="lede">{closing.description}</p>
             <div className="actions">
               <Action placement="closing" />
-              <Action placement="closing" action="information" secondary />
             </div>
           </div>
         </section>
       </main>
-      <footer className="wrap footer-inner">
+      <footer className="wrap footer-inner landing-footer">
         <Brand href="#inicio" />
         <small>© {new Date().getUTCFullYear()} {content.name}. {content.copyright}</small>
         <a href="/privacidad">{content.privacy.heading}</a>
       </footer>
+      <FloatingAction><Action placement="floating" /></FloatingAction>
     </>
   );
 }

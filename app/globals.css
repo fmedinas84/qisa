@@ -65,8 +65,13 @@ nav a { text-decoration: none; }
 .action svg { width: 1.1rem; height: 1.1rem; flex: none; }
 
 .stats { background: var(--sand); }
-.process { background: var(--sand); }
-.process .features li { border-color: var(--primary); }
+.process { position: relative; isolation: isolate; background: var(--ink); color: var(--paper); }
+.process :is(.eyebrow, .lede, .features p, .step-number, .feature-icon) { color: inherit; }
+.process .feature-icon { border-color: var(--paper); }
+.process-image { position: absolute; inset: 0; z-index: -1; }
+.process-image img { object-fit: cover; }
+.process-image::after { content: ""; position: absolute; inset: 0; background: rgb(0 0 0 / .68); }
+.process .features li { border-color: var(--sand); }
 .stats-inner { display: grid; gap: 1.5rem; padding-block: 2.2rem; }
 .stats h2 { font: 600 clamp(1.25rem, 2.4vw, 1.8rem)/1.2 var(--font); letter-spacing: normal; }
 .stats ul, .features, .trust-items { list-style: none; padding: 0; }
@@ -158,3 +163,38 @@ nav a { text-decoration: none; }
 .team-close { border: 1px solid var(--primary); border-radius: 999px; color: var(--ink); background: transparent; padding: .45rem .9rem; cursor: pointer; }
 .team-dialog h3, .team-dialog ul { margin-top: .65rem; }
 .team-dialog li + li { margin-top: .4rem; }
+
+.process-example { max-width: 60ch; margin-top: 1rem; }
+.trust-team { grid-column: 1 / -1; }
+.trust-team > p { margin-bottom: 1.25rem; max-width: 65ch; }
+.landing-footer { margin-bottom: calc(88px + env(safe-area-inset-bottom, 0px)); }
+.floating-action {
+  position: fixed;
+  z-index: 10;
+  inset-inline-end: max(4vw, env(safe-area-inset-right, 0px));
+  bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  display: flex;
+  padding: .45rem;
+  border: 1px solid var(--sand);
+  border-radius: 999px;
+  background: var(--paper);
+  box-shadow: 0 .35rem 1.4rem color-mix(in srgb, var(--ink) 18%, transparent);
+}
+
+@media (max-width: 480px) {
+  .floating-action { inset-inline-start: 4vw; }
+  .floating-action .action { flex: 1; }
+}
+
+.floating-action[data-visible="false"] { visibility: hidden; opacity: 0; pointer-events: none; transform: translateY(.75rem); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .floating-action { transition: opacity 220ms ease, transform 220ms ease, visibility 0s; }
+  .floating-action[data-visible="false"] { transition-delay: 0s, 0s, 220ms; }
+}
+
+#beneficios .features { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+@media (max-width: 760px) {
+  #beneficios .features { grid-template-columns: 1fr; }
+}
