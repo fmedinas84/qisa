@@ -55,7 +55,7 @@ export const content = {
   },
   company: {
     heading: "Qisa para tu empresa",
-    description: "Qisa es para empresas de cualquier tamaño, desde equipos pequeños hasta grandes organizaciones. Adaptamos el alcance del programa, y la formación de jefaturas a las necesidades, el tamaño y la forma de trabajar de tu equipo.",
+    description: "Qisa es para empresas de cualquier tamaño, desde equipos pequeños hasta grandes organizaciones. Adaptamos el alcance del programa y la formación de jefaturas a las necesidades, el tamaño y la forma de trabajar de tu equipo.",
     team: {
       heading: "30 años de experiencia combinada",
       profiles: [
@@ -88,7 +88,7 @@ export const content = {
     teamDescription: "QISA fue fundada por especialistas en psicología perinatal y derecho corporativo con trayectoria en los ámbitos público y privado.",
     items: [
       { icon: "heart", title: "Atención perinatal especializada", text: "Psicoterapia breve focalizada y acompañamiento en los hitos de salida y retorno laboral." },
-      { icon: "lock", title: "Confidencialidad clínica", text: "Las sesiones se mantienen bajo secreto profesional. La empresa recibe únicamente información agregada." },
+      { icon: "lock", title: "Confidencialidad clínica", text: "El contenido de las sesiones se mantiene bajo secreto profesional." },
     ],
   },
   closing: {
