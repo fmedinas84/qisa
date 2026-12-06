@@ -5,6 +5,7 @@ export const content = {
   navigation: [
     { id: "beneficios", label: "Beneficios" },
     { id: "como-funciona", label: "Cómo funciona" },
+    { id: "para-tu-empresa", label: "Qisa para tu empresa" },
     { id: "nosotros", label: "Nosotros" },
   ],
   actions: {
@@ -45,6 +46,8 @@ export const content = {
     ],
   },
   process: {
+    label: "Cómo funciona",
+    imageAlt: "Una profesional embarazada revisa un documento con una colega en la oficina",
     heading: "Así se prepara un retorno del postnatal",
     example: "Una colaboradora vuelve el próximo mes. Así se coordinan Personas, su jefatura y Qisa para acompañar la reincorporación.",
     items: [
@@ -53,7 +56,12 @@ export const content = {
       { icon: "chart", title: "Qisa acompaña a la colaboradora", text: "Ofrecemos apoyo psicológico perinatal individual y confidencial durante la transición." },
     ],
   },
+  company: {
+    heading: "Qisa para tu empresa",
+    description: "Qisa es para empresas de cualquier tamaño, desde equipos pequeños hasta grandes organizaciones. Adaptamos el alcance del programa, la formación de jefaturas y el seguimiento a las necesidades, el tamaño y la forma de trabajar de tu equipo.",
+  },
   trust: {
+    label: "Nosotros",
     team: {
       heading: "30 años de experiencia combinada",
       profiles: [

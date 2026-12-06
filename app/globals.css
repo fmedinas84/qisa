@@ -180,3 +180,19 @@ nav a { text-decoration: none; }
   .floating-action { inset-inline-start: 4vw; }
   .floating-action .action { flex: 1; }
 }
+
+.process-intro { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(1.5rem, 5vw, 4rem); align-items: center; }
+.process-image { position: relative; aspect-ratio: 3 / 2; overflow: hidden; border-radius: 6px 6px 48px 6px; }
+.process-image img { object-fit: cover; }
+.company .lede { max-width: 65ch; margin-top: 1rem; }
+.company + .trust { border-top: 1px solid var(--sand); }
+.floating-action[data-visible="false"] { visibility: hidden; opacity: 0; pointer-events: none; transform: translateY(.75rem); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .floating-action { transition: opacity 220ms ease, transform 220ms ease, visibility 0s; }
+  .floating-action[data-visible="false"] { transition-delay: 0s, 0s, 220ms; }
+}
+
+@media (max-width: 760px) {
+  .process-intro { grid-template-columns: 1fr; }
+}

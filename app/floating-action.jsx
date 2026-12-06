@@ -13,5 +13,5 @@ export default function FloatingAction({ children }) {
     return () => window.removeEventListener("scroll", updateVisibility);
   }, []);
 
-  return visible ? <div className="floating-action">{children}</div> : null;
+  return <div className="floating-action" data-visible={visible}>{children}</div>;
 }
