@@ -158,3 +158,25 @@ nav a { text-decoration: none; }
 .team-close { border: 1px solid var(--primary); border-radius: 999px; color: var(--ink); background: transparent; padding: .45rem .9rem; cursor: pointer; }
 .team-dialog h3, .team-dialog ul { margin-top: .65rem; }
 .team-dialog li + li { margin-top: .4rem; }
+
+.process-example { max-width: 60ch; margin-top: 1rem; }
+.trust-team { grid-column: 1 / -1; }
+.trust-team > p { margin-bottom: 1.25rem; max-width: 65ch; }
+.landing-footer { margin-bottom: calc(88px + env(safe-area-inset-bottom, 0px)); }
+.floating-action {
+  position: fixed;
+  z-index: 10;
+  inset-inline-end: max(4vw, env(safe-area-inset-right, 0px));
+  bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  display: flex;
+  padding: .45rem;
+  border: 1px solid var(--sand);
+  border-radius: 999px;
+  background: var(--paper);
+  box-shadow: 0 .35rem 1.4rem color-mix(in srgb, var(--ink) 18%, transparent);
+}
+
+@media (max-width: 480px) {
+  .floating-action { inset-inline-start: 4vw; }
+  .floating-action .action { flex: 1; }
+}

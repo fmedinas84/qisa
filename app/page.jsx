@@ -1,4 +1,5 @@
 import Image from "next/image";
+import FloatingAction from "./floating-action";
 import TeamProfiles from "./team-profiles";
 import { content } from "./content";
 import { Action, Brand, Feature } from "./ui";
@@ -53,6 +54,7 @@ export default function Home() {
           <div className="wrap section">
             <p className="eyebrow">{content.navigation[1].label}</p>
             <h2 id="process-title">{process.heading}</h2>
+            <p className="lede process-example">{process.example}</p>
             <ol className="features steps">
               {process.items.map((item, index) => (
                 <li key={item.title}><span className="step-number" aria-hidden="true">0{index + 1}</span><Feature item={item} /></li>
@@ -61,11 +63,14 @@ export default function Home() {
           </div>
         </section>
         <section className="wrap section trust" id="nosotros" aria-labelledby="trust-title">
-          <div><p className="eyebrow">{content.navigation[2].label}</p><h2 id="trust-title">{trust.heading}</h2><p className="lede">{trust.description}</p></div>
+          <div><p className="eyebrow">{content.navigation[2].label}</p><h2 id="trust-title">{trust.heading}</h2><p className="lede">{trust.followup}</p></div>
           <ul className="trust-items">
             {trust.items.map(item => <li key={item.title}><Feature item={item} /></li>)}
           </ul>
-          <TeamProfiles team={trust.team} />
+          <div className="trust-team">
+            <p>{trust.description}</p>
+            <TeamProfiles team={trust.team} />
+          </div>
         </section>
         <section className="closing" aria-labelledby="closing-title">
           <div className="wrap section">
@@ -73,16 +78,16 @@ export default function Home() {
             <p className="lede">{closing.description}</p>
             <div className="actions">
               <Action placement="closing" />
-              <Action placement="closing" action="information" secondary />
             </div>
           </div>
         </section>
       </main>
-      <footer className="wrap footer-inner">
+      <footer className="wrap footer-inner landing-footer">
         <Brand href="#inicio" />
         <small>© {new Date().getUTCFullYear()} {content.name}. {content.copyright}</small>
         <a href="/privacidad">{content.privacy.heading}</a>
       </footer>
+      <FloatingAction><Action placement="floating" /></FloatingAction>
     </>
   );
 }

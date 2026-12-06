@@ -20,7 +20,7 @@ export function Brand({ href }) {
   return <a className="brand" href={href} aria-label="Qisa, inicio"><Image src={logo} alt="" unoptimized /></a>;
 }
 
-export function Action({ action = "meeting", placement, secondary = false, href }) {
+export function Action({ action = "information", placement, secondary = false, href }) {
   const attributes = {
     id: `cta-${placement}-${action}`,
     className: secondary ? "action action-secondary" : "action",
