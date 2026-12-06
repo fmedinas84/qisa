@@ -104,10 +104,10 @@ export default function Home() {
           <h2 id="faq-title">Preguntas frecuentes para equipos de Personas</h2>
           <div className="faq-items">
             {faq.map(([question, answer]) => (
-              <div key={question}>
-                <h3>{question}</h3>
+              <details key={question}>
+                <summary>{question}</summary>
                 <p>{answer}</p>
-              </div>
+              </details>
             ))}
           </div>
         </section>
