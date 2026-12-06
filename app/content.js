@@ -1,7 +1,7 @@
 export const content = {
   name: "QISA",
   title: "Salud mental materna y retorno del postnatal para empresas | Qisa",
-  description: "Qisa acompaña el retorno del postnatal en empresas de Chile con coaching perinatal, apoyo psicológico confidencial y formación para jefaturas y equipos de Personas."
+  description: "Qisa acompaña el retorno del postnatal en empresas de Chile con coaching perinatal, apoyo psicológico confidencial y formación para jefaturas y equipos de Personas.",
   navigation: [
     { id: "beneficios", label: "Beneficios" },
     { id: "como-funciona", label: "Cómo funciona" },
