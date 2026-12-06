@@ -1,7 +1,7 @@
 export const content = {
   name: "QISA",
-  title: "QISA | Salud mental materna en el trabajo",
-  description: "QISA ayuda a las empresas a retener talento durante la maternidad con apoyo psicológico perinatal, preparación del retorno laboral y formación para jefaturas.",
+  title: "Salud mental materna y retorno del postnatal para empresas | Qisa",
+  description: "Qisa acompaña el retorno del postnatal en empresas de Chile con coaching perinatal, apoyo psicológico confidencial y formación para jefaturas y equipos de Personas."
   navigation: [
     { id: "beneficios", label: "Beneficios" },
     { id: "como-funciona", label: "Cómo funciona" },
@@ -104,6 +104,20 @@ export const content = {
       },
     ],
   },
+  faq: [
+    [
+      "¿Qué es Qisa y a quién está dirigido?",
+      "Qisa es una consultora chilena de salud mental materna en el trabajo. Ayuda a equipos de Personas y jefaturas a preparar la salida prenatal y el regreso después del postnatal."
+    ],
+    [
+      "¿Cuándo puede comenzar el acompañamiento para el regreso del postnatal?",
+      "El coaching para el regreso puede comenzar dos semanas antes de la reincorporación. Incluye dos sesiones online para preparar la transición laboral."
+    ],
+    [
+      "¿La empresa tiene acceso al contenido de las sesiones?",
+      "El contenido de las sesiones psicológicas es confidencial y queda bajo secreto profesional. La jefatura recibe herramientas para acompañar la reincorporación."
+    ]
+  ],
   closing: {
     heading: "Conversemos sobre cómo QISA puede aportar valor a tu organización",
     description: "En una primera reunión revisamos cómo gestiona hoy tu equipo el regreso del postnatal y qué apoyo tendría sentido implementar en tu organización.",

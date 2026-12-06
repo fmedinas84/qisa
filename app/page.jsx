@@ -2,12 +2,34 @@ import Image from "next/image";
 import FloatingAction from "./floating-action";
 import TeamProfiles from "./team-profiles";
 import { content } from "./content";
+import { siteUrl } from "./site-url";
 import { Action, Brand, Feature } from "./ui";
 
 export default function Home() {
-  const { hero, stats, benefits, process, company, closing } = content;
+  const { hero, stats, benefits, process, company, faq, closing } = content;
+  const organizationId = siteUrl ? new URL("/#organizacion", siteUrl).href : "#organizacion";
+  const schema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": organizationId,
+        name: "Qisa",
+        ...(siteUrl && { url: siteUrl.href, logo: new URL("/qisa-logo.png", siteUrl).href }),
+      },
+      {
+        "@type": "Service",
+        name: "Salud mental materna y retorno del postnatal para empresas",
+        description: content.description,
+        provider: { "@id": organizationId },
+        areaServed: { "@type": "Country", name: "Chile" },
+      },
+    ],
+  };
+
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
       <a className="skip-link" href="#contenido">Ir al contenido</a>
       <header className="site-header" id="inicio">
         <div className="wrap header-inner">
@@ -76,6 +98,17 @@ export default function Home() {
           <div className="trust-team" id="nosotros">
             <p>{company.teamDescription}</p>
             <TeamProfiles team={company.team} />
+          </div>
+        </section>
+        <section className="wrap section faq" aria-labelledby="faq-title">
+          <h2 id="faq-title">Preguntas frecuentes para equipos de Personas</h2>
+          <div className="faq-items">
+            {faq.map(([question, answer]) => (
+              <div key={question}>
+                <h3>{question}</h3>
+                <p>{answer}</p>
+              </div>
+            ))}
           </div>
         </section>
         <section className="closing" aria-labelledby="closing-title">

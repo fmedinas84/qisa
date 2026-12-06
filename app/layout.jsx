@@ -1,12 +1,11 @@
 import "./globals.css";
 import { content } from "./content";
 
-const { VERCEL_PROJECT_PRODUCTION_URL: productionHost, VERCEL_URL: deploymentHost } = process.env;
-const publicHost = productionHost || deploymentHost;
+import { siteUrl } from "./site-url";
 
 export const metadata = {
-  ...(publicHost && {
-    metadataBase: new URL(`https://${publicHost}`),
+  ...(siteUrl && {
+    metadataBase: siteUrl,
     alternates: { canonical: "/" },
   }),
   robots: { index: false },
@@ -18,7 +17,7 @@ export const metadata = {
     siteName: content.name,
     title: content.title,
     description: content.description,
-    ...(publicHost && { url: "/", images: [{ url: "/qisa-maternidad.png", width: 1536, height: 1024, alt: content.hero.alt }] }),
+    ...(siteUrl && { url: "/", images: [{ url: "/qisa-maternidad.png", width: 1536, height: 1024, alt: content.hero.alt }] }),
   },
 };
 

@@ -198,3 +198,8 @@ nav a { text-decoration: none; }
 @media (max-width: 760px) {
   #beneficios .features { grid-template-columns: 1fr; }
 }
+
+.faq { border-top: 1px solid var(--sand); }
+.faq-items { max-width: 76ch; margin-top: 2rem; }
+.faq-items > div { border-top: 1px solid var(--sand); padding-block: 1.2rem; }
+.faq-items p { margin-top: .4rem; }
