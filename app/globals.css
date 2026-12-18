@@ -72,13 +72,12 @@ nav a { text-decoration: none; }
 .process-image img { object-fit: cover; }
 .process-image::after { content: ""; position: absolute; inset: 0; background: rgb(0 0 0 / .68); }
 .process .features li { border-color: var(--sand); }
-.stats-inner { display: grid; gap: 1.5rem; padding-block: 2.2rem; }
+.stats-inner { display: grid; gap: 1.2rem; padding-block: 2rem; }
 .stats h2 { max-width: 35ch; font-size: clamp(1.8rem, 3.6vw, 3rem); line-height: 1.1; }
-.stats .stats-intro { max-width: 68ch; margin: -.5rem 0 0; font-size: 1.05rem; }
 .stats .challenges p { font-size: 1rem; }
-.stats-context { border-top: 1px solid var(--primary); padding-top: 1.4rem; }
-.stats .figures { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.stats .figures p { max-width: 58ch; }
+.stats .figures { grid-template-columns: 1fr; }
+.stats .figures li { display: grid; grid-template-columns: 1fr 2fr; align-items: center; gap: 1rem; border: 0; border-top: 1px solid var(--primary); padding: 1rem 0 0; }
+.stats .figures p { max-width: 70ch; margin: 0; }
 .stats-link { justify-self: start; font-weight: 600; text-decoration: underline; text-underline-offset: .25em; }
 .stats ul, .features, .trust-items { list-style: none; padding: 0; }
 .stats ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
@@ -136,7 +135,7 @@ nav a { text-decoration: none; }
   .hero, .trust { grid-template-columns: 1fr; }
   .hero-image { min-height: 0; aspect-ratio: 1.35; border-bottom-right-radius: 48px; }
   .hero h1 { font-size: clamp(2.8rem, 9vw, 4.6rem); }
-  .stats ul, .stats .figures { grid-template-columns: 1fr; }
+  .stats ul, .stats .figures li { grid-template-columns: 1fr; gap: .8rem; }
 }
 
 @media (max-width: 480px) {
