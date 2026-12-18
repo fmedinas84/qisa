@@ -19,19 +19,23 @@ export const content = {
     alt: "Una mujer embarazada descansa junto a una ventana en un espacio de trabajo",
   },
   stats: {
-    heading: "¿Qué pasa después del postnatal?",
+    heading: "¿Cuántas colaboradoras siguen en tu empresa un año después de volver del postnatal?",
+    intro: "Para entender esa cifra, vale la pena mirar cómo se prepara el regreso y qué ocurre en los meses siguientes.",
+    challenges: [
+      { title: "Continuidad laboral", text: "¿Quién conversa con la colaboradora sobre sus responsabilidades y sus oportunidades de desarrollo al volver?" },
+      { title: "Apoyo de las jefaturas", text: "¿Tus jefaturas tienen una pauta para acordar prioridades y abordar conversaciones sensibles?" },
+      { title: "Visibilidad para Personas", text: "¿Tu equipo detecta las dificultades a tiempo o recién las conoce en la entrevista de salida?" },
+    ],
+    context: "Maternidad, empleo y salud mental",
+    link: "Conoce cómo funciona QISA",
     items: [
       {
-        value: "15 puntos porcentuales",
-        text: "En Chile, 20 meses después del nacimiento de su primer hijo, la probabilidad de que las madres tuvieran empleo en el sector privado era unos 15 puntos porcentuales menor que la de los padres.",
+        value: "≈ 15 puntos porcentuales",
+        text: "En Chile, 20 meses después del nacimiento del primer hijo, la probabilidad de tener empleo en el sector privado era menor para las madres que para los padres.",
       },
       {
-        value: "Casi 1 de cada 5",
-        text: "A nivel mundial, casi una de cada cinco mujeres experimenta un problema de salud mental durante el embarazo o en el primer año después del parto.",
-      },
-      {
-        value: "12 meses después de volver",
-        text: "En tu empresa, ¿cuántas colaboradoras siguen en el equipo un año después de volver del postnatal?",
+        value: "Casi 1 de cada 5 mujeres",
+        text: "en el mundo experimenta un problema de salud mental durante el embarazo o en el primer año después del parto.",
       },
     ],
   },
