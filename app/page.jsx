@@ -58,11 +58,19 @@ export default function Home() {
         <section className="stats" aria-labelledby="stats-title">
           <div className="wrap stats-inner">
             <h2 id="stats-title">{stats.heading}</h2>
-            <ul>
+            <p className="stats-intro">{stats.intro}</p>
+            <ul className="challenges">
+              {stats.challenges.map(({ title, text }) => (
+                <li key={title}><h3>{title}</h3><p>{text}</p></li>
+              ))}
+            </ul>
+            <h3 className="stats-context">{stats.context}</h3>
+            <ul className="figures">
               {stats.items.map(({ value, text }) => (
                 <li key={value}><strong>{value}</strong><p>{text}</p></li>
               ))}
             </ul>
+            <a className="stats-link" href="#como-funciona">{stats.link} <span aria-hidden="true">↓</span></a>
           </div>
         </section>
         <section className="wrap section" id="beneficios" aria-labelledby="benefits-title">
